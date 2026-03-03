@@ -45,11 +45,10 @@ class AuthService extends AuthRepository {
       await _auth.sendPasswordResetEmail(
           email: email,
           actionCodeSettings: ActionCodeSettings(
-            url: 'https://demosports.page.link/resetPasswordScreen',
+            url: 'https://e-commerce-riverpod.web.app/reset',
             androidPackageName: 'com.example.wac_sports',
             androidInstallApp: true,
             handleCodeInApp: true,
-            
           ));
       return AuthResult(result: true, message: "Email send to $email");
     } on FirebaseAuthException catch (e) {

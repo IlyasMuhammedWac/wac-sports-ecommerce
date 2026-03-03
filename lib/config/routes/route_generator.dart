@@ -9,6 +9,7 @@ import 'package:wac_sports/feature/authentication/view/reset_password.dart';
 import 'package:wac_sports/feature/authentication/view/splash_screen.dart';
 import 'package:wac_sports/feature/category/view/category_screen.dart';
 import 'package:wac_sports/feature/home/view/landing_screen.dart';
+import 'package:wac_sports/feature/product_detail/view/product_detail_screen.dart';
 
 class RouteGenerator {
   static Route generateRoute(RouteSettings settings) {
@@ -35,6 +36,9 @@ class RouteGenerator {
         final category = settings.arguments as CategoryModel;
         return _buildRoute(
             Routes.categoryScreen, CategoryScreen(category: category));
+      case Routes.productDetailScreen:
+        return _buildRoute(
+            Routes.productDetailScreen, const ProductDetailScreeen());
       default:
         return _buildRoute('/', const SizedBox());
     }

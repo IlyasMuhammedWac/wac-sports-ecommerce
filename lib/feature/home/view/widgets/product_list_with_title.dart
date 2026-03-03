@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:wac_sports/config/routes/routes.dart';
 import 'package:wac_sports/config/styles/font_palette.dart';
 import 'package:wac_sports/core/constants/app_constants.dart';
 import 'package:wac_sports/feature/category/view/widgets/product_card_widget.dart';
@@ -41,9 +42,14 @@ class ProductListWithTitle extends StatelessWidget {
                   left: index == 0 ? 10 : 0,
                   right: index == listOfProducts.length - 1 ? 10 : 0,
                 ),
-                child: ProductCardWidget(
-                  product: listOfProducts[index],
-                  size: const Size(180, 200),
+                child: InkWell(
+                  onTap: () {
+                    Navigator.pushNamed(context, Routes.productDetailScreen);         
+                  },
+                  child: ProductCardWidget(
+                    product: listOfProducts[index],
+                    size: const Size(180, 200),
+                  ),
                 ),
               ),
               separatorBuilder: (context, index) => 10.horizontalSpace,

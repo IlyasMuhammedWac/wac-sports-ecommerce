@@ -6,8 +6,8 @@ class AppConstants {
 }
 
 final list = [
-  "https://rightangleglobal.com/wp-content/uploads/2023/08/cover_1_blog_2.jpg",
-  // "https://www.quickeselling.com/wp-content/uploads/2019/11/sport_web-min.jpg"
+  // "https://rightangleglobal.com/wp-content/uploads/2023/08/cover_1_blog_2.jpg",
+  "https://www.quickeselling.com/wp-content/uploads/2019/11/sport_web-min.jpg"
 ];
 
 const bannerImage =
